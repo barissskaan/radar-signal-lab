@@ -1,0 +1,7 @@
+Moving-target metrics (50 frames)
+  Detection probability        100.00% (132/132)
+  False alarms per frame       1.62 (81 total)
+  Confirmed-track range RMSE   0.0048 m
+  Confirmed-track velocity RMSE 0.0245 m/s
+  Track ID switches            0
+  Confirmed-track matches      126/132
