@@ -1,0 +1,39 @@
+=== 60 GHz FMCW Vital-Sign Extraction Metrics ===
+
+Radar & Scene Parameters:
+  Center frequency f_c       : 60.00 GHz
+  Wavelength lambda          : 4.997 mm
+  Bandwidth B                : 4.00 GHz
+  Range resolution delta_R   : 3.75 cm
+  Phase sensitivity 4pi/lam  : 2.515 rad/mm
+  Slow-time frame rate       : 20.0 Hz (duration 90 s)
+  Max unambiguous velocity   : 24.98 mm/s
+  Nominal post-FFT SNR       : 18.0 dB (seed=42)
+
+Nominal Run Results:
+  True subject range         : 1.000 m
+  Selected range bin         : #27 (1.012 m)
+  True IQ static DC offset   : +1.3351 -0.1373j
+  Circle-fit center          : +1.3199 -0.1459j (err = 0.0175)
+  Simple-mean DC (90 s)      : +1.3380 -0.1010j (err = 0.0364)
+  Simple-mean DC (partial arc): +0.9449 -0.0403j (err = 0.4021)
+  Displacement RMSE          : 0.0385 mm
+
+Rate Accuracy (20 s window, 1 s step):
+  Respiration rate           : MAE = 0.002 brpm, RMSE = 0.002 brpm, Max = 0.008 brpm
+  Heart rate (harmonic rej.) : MAE = 0.183 bpm, RMSE = 0.207 bpm, Max = 0.350 bpm
+  Heart rate (naive peak)    : MAE = 26.668 bpm, RMSE = 26.815 bpm, Max = 32.449 bpm
+
+SNR Sweep (mean +/- std over 5 deterministic seeds per SNR):
+  SNR (dB) | Heart MAE (bpm)  | Resp MAE (brpm)
+  ---------+------------------+----------------
+      -2.0 |  13.44 +/-  2.26 |  0.83 +/- 0.69
+       2.0 |   6.45 +/-  4.42 |  0.12 +/- 0.03
+       4.0 |   2.66 +/-  1.95 |  0.06 +/- 0.02
+       6.0 |   0.44 +/-  0.32 |  0.03 +/- 0.02
+      10.0 |   0.19 +/-  0.01 |  0.00 +/- 0.00
+      14.0 |   0.17 +/-  0.02 |  0.00 +/- 0.00
+      18.0 |   0.17 +/-  0.01 |  0.00 +/- 0.00
+      24.0 |   0.18 +/-  0.00 |  0.00 +/- 0.00
+
+Total demo runtime: 1.80 s
